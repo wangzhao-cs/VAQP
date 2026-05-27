@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local secrets
+.env
+.env.*
+apikey
+*apikey*
+*.key
+
+# Local data and caches
+/data/
+.vaqp_data/
+.vaqp_llm_cache/
+*.sqlite
+*.sqlite3
+*.db
+*.db-wal
+*.db-shm
+
+# Generated experiment outputs
+experiments/results/
+*.csv
+*.jsonl
+
+# Paper (not released publicly)
+paper/
+
+# OS/editor
+.DS_Store
+.vscode/
+.idea/
